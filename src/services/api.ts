@@ -9,7 +9,6 @@ export const countryApi = {
       // API v3.1 requires specifying fields and limits to 10 fields max
       const fields = 'name,capital,region,population,flags,languages,area,cca2,independent,continents';
       const response = await axios.get<Country[]>(`${API_BASE_URL}/all?fields=${fields}`);
-      console.log(response.data, '112211');
       return response.data;
     } catch (error) {
       console.error('Error fetching countries:', error);
